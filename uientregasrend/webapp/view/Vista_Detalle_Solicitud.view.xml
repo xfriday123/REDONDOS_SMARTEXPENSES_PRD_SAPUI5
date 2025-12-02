@@ -1,0 +1,242 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:tab="sap.ui.table" xmlns:l="sap.ui.layout"
+	controllerName="nsrdos.uientregasrend.controller.Vista_Detalle_Solicitud" xmlns:html="http://www.w3.org/1999/xhtml">
+	<App>
+		<pages>
+			<Page title="Title">
+				<customHeader>
+					<OverflowToolbar height="auto" width="100%">
+						<Button id="idNav" icon="sap-icon://nav-back" press="pressVolver"/>
+						<ToolbarSpacer></ToolbarSpacer>
+						<Title level="H3" text="Detalle de la solicitud"/>
+						<core:Icon src="sap-icon://business-one" class="size2" color="#d10a0a"></core:Icon>
+						<ToolbarSpacer></ToolbarSpacer>
+					</OverflowToolbar>
+				</customHeader>
+				<content>
+					<OverflowToolbar height="auto" width="100%">
+						<ToolbarSpacer></ToolbarSpacer>
+						<Button icon="sap-icon://search" type="Emphasized" text="Band. Anticipos" press="pressBandAnti"/>
+						<Button icon="sap-icon://search" type="Emphasized" text="Band. Solicitudes" press="pressBandSoli"/>
+						<Button icon="sap-icon://search" type="Emphasized" text="Band. Liquidación"/>
+					</OverflowToolbar>
+					<ObjectHeader id="oh1" binding="{path : 'myParam>/solicitudSeleccionada'}" responsive="true" fullScreenOptimized="false"
+						icon="sap-icon://sap-box" title="{myParam>MOT_SOL}" backgroundDesign="Translucent" number="Nro. {myParam>NRO_SOL}"
+						intro="Solicitante: {myParam>USR_SOL}">
+						<attributes>
+							<ObjectAttribute text="{path: 'myParam>FEC_SOL', formatter: '.fecSolicitudFormato'}" title="Fec. Solicitud"/>
+							<ObjectAttribute text="{path: 'myParam>WERKS', formatter: '.areaFormato'}" title="Área"/>
+						</attributes>
+						<statuses>
+							<ObjectStatus title="Tipo de solicitud" text="{path: 'myParam>TIP_SOL', formatter: '.tipoSolicitudFormato2'}"
+								state="{path: 'myParam>TIP_SOL', formatter: '.tipoSolicitudFormato1'}"/>
+							<ObjectStatus title="Estado" text="{path: 'myParam>EST_SOL', formatter: '.tipoSolicitudEstado2'}"
+								state="{path: 'myParam>EST_SOL', formatter: '.tipoSolicitudEstado'}"/>
+						</statuses>
+					</ObjectHeader>
+					<Panel expandable="true" expanded="true" headerText="Anticipos ({myParam>/anticipoDet/length})" width="auto">
+						<content>
+							<Button type="Emphasized" text="Reporte Excel" id="idExcel" press="onPressExcel" icon="sap-icon://excel-attachment"/>
+							<HBox justifyContent="Center">
+								<Table id="idAnticipoDet" inset="false" width="100%" items="{myParam>/anticipoDet}"
+									noDataText="Sin nigún anticipo creado para la solicitud {myParam>/solicitudSeleccionada/NRO_SOL}.">
+									<columns>
+										<Column width="8%" hAlign="Center">
+											<Text text="Tipo anticipo"/>
+										</Column>
+										<Column width="5%" hAlign="Center">
+											<Text text="Nro.Ant."/>
+										</Column>
+										<Column width="10%" demandPopin="true" minScreenWidth="Tablet" hAlign="Left">
+											<Text text="Descripción"/>
+										</Column>
+										<Column width="8%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Importe"/>
+										</Column>
+										<Column width="5%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Moneda"/>
+										</Column>
+										<Column width="10%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="N° Doc. Sap"/>
+										</Column>
+										<Column width="8%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Fecha Anticipo"/>
+										</Column>
+										<Column width="8%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Sociedad"/>
+										</Column>
+										<Column width="8%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Ejercicio"/>
+										</Column>
+										<Column width="10%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Usuario creador"/>
+										</Column>
+										<Column width="10%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Usuario aprovador"/>
+										</Column>
+										<Column width="10%" hAlign="Center">
+											<Text text="Estado"/>
+										</Column>
+									</columns>
+									<items>
+										<ColumnListItem>
+											<cells>
+												<ObjectStatus text="{path: 'myParam>TIP_SAR', formatter: '.tipoSolicitudEstadoAnt2'}"
+													state="{path: 'myParam>TIP_SAR', formatter: '.tipoSolicitudEstadoAnt'}"/>
+												<Label text="{myParam>NRO_SAR}" width="100%" textAlign="Center" wrapping="true"/>
+												<Label text="{myParam>COM_SAR}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>IMP_SAR}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>MON_SAR}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>BELNR}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{path: 'myParam>FEC_SAR', formatter: '.fecSolicitudFormato'}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>BUKRS}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>GJAHR}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{path: 'myParam>USR_SAR', formatter: '.validarEspacio2'}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{path: 'myParam>USR_APR', formatter: '.validarEspacio'}" width="100%" textAlign="Left" wrapping="true"/>
+												<ObjectStatus text="{path: 'myParam>EST_SAR', formatter: '.tipoSolicitudEstado2'}"
+													state="{path: 'myParam>EST_SAR', formatter: '.tipoSolicitudEstado'}"/>
+											</cells>
+										</ColumnListItem>
+									</items>
+								</Table>
+							</HBox>
+						</content>
+					</Panel>
+					<Panel id="idPanelLiq" expandable="true" expanded="true" headerText="Liquidación de gastos ({myParam>/liquidacionDet/length})" width="auto">
+						<content>
+							<Button type="Emphasized" text="Reporte Excel" id="idExcel2" press="onPressExcel2" icon="sap-icon://excel-attachment"/>
+							<HBox justifyContent="Center">
+								<Table id="idLiquidacionDet" inset="false" width="100%"
+									items="{ path: 'myParam>/liquidacionDet', sorter: [{ path: 'myParam>NRO_LIQ', descending: false },{ path: 'myParam>FEC_LIQ', descending: false },{ path: 'myParam>TXT_EST', descending: false }]}"
+									noDataText="Sin nigún detalle de liquidación creado para la solicitud {myParam>/solicitudSeleccionada/NRO_SOL}.">
+									<columns>
+										<Column width="15%" hAlign="Left" mergeDuplicates="true">
+											<Text text="Nro.Liq."/>
+										</Column>
+										<Column width="20%" minScreenWidth="Tablet" demandPopin="true" hAlign="Center">
+											<Text text="Fec.Liq."/>
+										</Column>
+										<Column width="20%" mergeDuplicates="true" hAlign="Left">
+											<Text text="Texto Breve"/>
+										</Column>
+										<Column width="20%" minScreenWidth="Tablet" demandPopin="true" hAlign="Center">
+											<Text text="Imp. Liquidado"/>
+										</Column>
+										<Column width="20%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Mda. SAR"/>
+										</Column>
+										<!--<Column width="20%" minScreenWidth="Tablet" demandPopin="true" hAlign="Center">-->
+										<!--	<Text text="Ind. IGV"/>-->
+										<!--</Column>-->
+										<Column width="20%" hAlign="Center">
+											<Text text="Estado Liq."/>
+										</Column>
+									</columns>
+									<items>
+										<ColumnListItem type="Navigation" press=".tableMethod" selected="true">
+											<cells>
+												<Label text="{myParam>NRO_LIQ}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{path: 'myParam>FEC_LIQ', formatter: '.fecSolicitudFormato'}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>TXT_EST}" width="100%" textAlign="Left" wrapping="true"/>
+												<ObjectNumber number="{myParam>MONTO}"/>
+												<ObjectNumber unit="{myParam>MONTO_MON}"/>
+												<ObjectStatus text="{path: 'myParam>EST_LIQ', formatter: '.tipoSolicitudEstado2'}"
+													state="{path: 'myParam>EST_LIQ', formatter: '.tipoSolicitudEstado'}"/>
+											</cells>
+										</ColumnListItem>
+									</items>
+								</Table>
+							</HBox>
+							<HBox justifyContent="Center">
+								<l:VerticalLayout width="100%" id="idLayoutVertical">
+									<!--<OverflowToolbar width="100%">-->
+									<!--	<Button icon="sap-icon://nav-back" text="Volver" enabled="true" press="onPressVolver" type="Emphasized"/>-->
+									<!--					<Title id="idTitlePanel" level="H2"/>-->
+									<!--				<ToolbarSpacer/>-->
+									<!--				<Title text="Detalle de liquidación de gastos ({myParam>/liquidacionDetDet/length})" level="H2"/>-->
+									<!--</OverflowToolbar>-->
+									<OverflowToolbar>
+										<content>
+											<Button icon="sap-icon://nav-back" text="Volver" enabled="true" press="onPressVolver" type="Emphasized"/>
+											<Title id="idTitlePanel" level="H2"/>
+											<ToolbarSpacer/>
+											<Button icon="sap-icon://print" text="Imprimir" enabled="true" press="onPrint" type="Emphasized"/>
+											<Button type="Emphasized" text="Reporte Excel" id="idExcel3" press="onPressExcel3" icon="sap-icon://excel-attachment"/>
+										</content>
+									</OverflowToolbar>
+									<OverflowToolbar>
+										<content>
+											
+										</content>
+									</OverflowToolbar>
+								</l:VerticalLayout>
+							</HBox>
+							<Title text="Detalle de liquidación de gastos ({myParam>/liquidacionDetDet/length})" level="H2"/>
+											<ToolbarSpacer/>
+							<HBox justifyContent="Center">
+								<Table id="idLiquidacionDetDet" inset="false" width="100%"
+									items="{ path: 'myParam>/liquidacionDetDet',sorter: { path: 'myParam>POS_LIQ2', descending: false }}"
+									noDataText="Sin nigún detalle de anticipo creado para la solicitud {myParam>/solicitudSeleccionada/NRO_SOL}.">
+									<headerToolbar></headerToolbar>
+									<Title text="Products" level="H2"/>
+									<columns>
+										<Column width="8%" demandPopin="true" minScreenWidth="Tablet" hAlign="Left">
+											<Text text="Posición"/>
+										</Column>
+										<Column width="9%" demandPopin="true" minScreenWidth="Tablet" hAlign="Left">
+											<Text text="Concepto pago"/>
+										</Column>
+										<Column width="9%" demandPopin="true" minScreenWidth="Tablet" hAlign="Left">
+											<Text text="Nombre Concepto pago"/>
+										</Column>
+										<Column width="9%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Imp.Mda.SAR"/>
+										</Column>
+										<Column width="11%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="RUC/DNI"/>
+										</Column>
+										<Column width="14%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Nombre"/>
+										</Column>
+										<Column width="9%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Tipo"/>
+										</Column>
+										<Column width="11%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Comprobante"/>
+										</Column>
+										<Column width="9%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Fec. Gasto"/>
+										</Column>
+										<Column width="9%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Ind.IGV"/>
+										</Column>
+										<Column width="10%" minScreenWidth="Tablet" demandPopin="true" hAlign="Left">
+											<Text text="Estado"/>
+										</Column>
+									</columns>
+									<items>
+										<ColumnListItem>
+											<cells>
+												<Label text="{myParam>POS_LIQ}" width="100%" textAlign="Center" wrapping="true"/>
+												<Label text="{myParam>CON_GTO}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>TXT_GTO}" width="100%" textAlign="Left" wrapping="true"/>
+												<ObjectNumber number="{myParam>IMP_GTO_MSAR}" unit="{myParam>MON_GTO_MSAR}"/>
+												<Label text="{myParam>NIF_PROV}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>RAZ_PROV}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>TIP_COMP}{path: 'myParam>TIP_COMP', formatter: '.tipComprFormato'}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>NRO_COMP}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{path: 'myParam>FEC_GTO', formatter: '.fecSolicitudFormato'}" width="100%" textAlign="Left" wrapping="true"/>
+												<Label text="{myParam>IND_IGV_GTO}" width="100%" textAlign="Left" wrapping="true"/>
+												<ObjectStatus text="{path: 'myParam>EST_LIQD', formatter: '.tipoSolicitudEstado2'}"
+													state="{path: 'myParam>EST_LIQD', formatter: '.tipoSolicitudEstado'}"/>
+											</cells>
+										</ColumnListItem>
+									</items>
+								</Table>
+							</HBox>
+						</content>
+					</Panel>
+				</content>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>

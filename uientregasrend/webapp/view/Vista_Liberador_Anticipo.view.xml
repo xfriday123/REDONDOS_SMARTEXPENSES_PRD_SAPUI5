@@ -1,0 +1,55 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"
+	controllerName="nsrdos.uientregasrend.controller.Vista_Liberador_Anticipo" xmlns:html="http://www.w3.org/1999/xhtml">
+	<App>
+		<pages>
+			<Page title="Title">
+				<customHeader>
+					<Bar>
+						<contentLeft>
+							<Button id="idNav" icon="sap-icon://nav-back" press="pressVolver"/>
+						</contentLeft>
+						<contentMiddle>
+							<Toolbar>
+								<Title level="H3" text="Liberador de anticipos"/>
+								<core:Icon src="sap-icon://travel-expense-report" class="size2" color="#d10a0a"></core:Icon>
+							</Toolbar>
+						</contentMiddle>
+					</Bar>
+				</customHeader>
+				<content>
+					<List id="idTablaSolicitud" items="{myParam>/badejaAnticipo}" mode="MultiSelect" includeItemInSelection="true" sticky="HeaderToolbar">
+						<headerToolbar>
+							<OverflowToolbar height="auto" width="100%" class="sapUiTinyMargin">
+								<Label text="Tabla de anticipos a liberar ({ path: 'myParam>/badejaAnticipo/length'})" design="Bold" class="miTituloBlanco"/>
+								<ToolbarSpacer></ToolbarSpacer>
+								<SearchField width="220px" placeholder="Filtrar N° de anticipo ..." liveChange="onSearchAnti"/>
+								<Button icon="sap-icon://search" type="Emphasized" text="Ver Solicitud" press="onPressSolicitud"/>
+								<Button icon="sap-icon://paid-leave" press="onLiberar" type="Emphasized" text="Liberar"/>
+								<Button icon="sap-icon://unpaid-leave" press="onRechazar" type="Emphasized" text="Rechazar"/>
+									<Button type="Emphasized" text="Reporte Excel"  id="idExcel" press="onPressExcel" icon="sap-icon://excel-attachment"/>
+							</OverflowToolbar>
+						</headerToolbar>
+						<items>
+							<ObjectListItem title="{myParam>COM_SAR}" intro="Solicitante: {myParam>USR_SAR}" icon="sap-icon://sales-order-item" type="Active"
+								number="Importe {myParam>IMP_SAR}" numberUnit="{myParam>MON_SAR}">
+								<firstStatus>
+									<ObjectStatus title="Tipo de solicitud" text="{path: 'myParam>TIP_SOL', formatter: '.tipoSolicitudFormato2'}"
+										state="{path: 'myParam>TIP_SOL', formatter: '.tipoSolicitudFormato1'}"/>
+								</firstStatus>
+								<secondStatus>
+									<ObjectStatus title="Estado" text="{path: 'myParam>EST_SAR', formatter: '.tipoSolicitudEstado2'}"
+										state="{path: 'myParam>EST_SAR', formatter: '.tipoSolicitudEstado'}"/>
+								</secondStatus>
+								<attributes>
+									<ObjectAttribute text="{path: 'myParam>FEC_SAR', formatter: '.fecSolicitudFormato'}" title="Fec. Anticipo"/>
+									<ObjectAttribute text="{myParam>NRO_SAR}" title="Nro. anticipo"/>
+									<ObjectAttribute text="{myParam>NRO_SOL}" title="Nro. Solicitud"/>
+								</attributes>
+							</ObjectListItem>
+						</items>
+					</List>
+				</content>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>

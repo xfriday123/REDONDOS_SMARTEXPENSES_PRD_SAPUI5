@@ -1,0 +1,166 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:l="sap.ui.layout"
+	controllerName="nsrdos.uientregasrend.controller.Vista_Crear_Liquidacion" xmlns:html="http://www.w3.org/1999/xhtml">
+	<App>
+		<pages>
+			<Page title="Title">
+				<customHeader>
+					<OverflowToolbar height="auto" width="100%">
+						<Button id="idNav" icon="sap-icon://nav-back" press="pressVolver"/>
+						<ToolbarSpacer></ToolbarSpacer>
+						<Title level="H3" text="Crear liquidación de gastos"/>
+						<core:Icon src="sap-icon://commission-check" class="size2" color="#d10a0a"></core:Icon>
+						<ToolbarSpacer></ToolbarSpacer>
+					</OverflowToolbar>
+				</customHeader>
+				<content>
+					<OverflowToolbar id="idToolbarBoton" height="auto" width="100%">
+						<ToolbarSpacer></ToolbarSpacer>
+						<Button icon="sap-icon://search" type="Emphasized" text="Band. Anticipos" press="pressBandAnti"/>
+						<Button icon="sap-icon://search" type="Emphasized" text="Band. Solicitudes" press="pressBandSoli"/>
+						<Button icon="sap-icon://search" type="Emphasized" text="Band. Liquidación" press="pressBandLiq"/>
+						<!--<Button icon="sap-icon://search" type="Emphasized" text="Ver Liquidación"/>-->
+						<Button id="idBtnGuardarLiq" icon="sap-icon://save" type="Emphasized" text="Guardar para liquidación" enabled="false"
+							press="pressGuardarLiqFinal"/>
+					</OverflowToolbar>
+					<Toolbar height="auto" width="100%" id="idToolbarCabecera">
+						<!--<Panel  expandable="true" expanded="true" headerText="Datos Solicitud" width="40%" height="100%">-->
+						<!--	<content>-->
+						<l:VerticalLayout width="40%" id="idVerticalToolbar">
+							<Toolbar width="100%" class="sapUiTinyMargin" id="idToolbar01">
+								<Label text="Nro. Liq.:" textAlign="Left" width="20%" design="Bold"></Label>
+								<Input id="idNroLiquidacion" width="30%" editable="false" placeholder="Sin generar ..."></Input>
+								<Button id="idButtonNroLiq" icon="sap-icon://save" type="Default" text="Generar Nro. Liq." width="30%" press="pressCrearCabeceraLiq"/>
+								<Label text="" width="10%" design="Bold"></Label>
+							</Toolbar >
+							<Toolbar width="100%" class="sapUiTinyMargin" id="idToolbar02">
+								<Label text="Nro. Solicitud:" textAlign="Left" width="20%" design="Bold"></Label>
+								<Input id="idNroSolicitud" width="30%" editable="true" maxLength="15" placeholder="Ingrese la solicitud a liquidar (15) ..."></Input>
+								<Button id="idButtonRecuperar" icon="sap-icon://search" type="Default" text="Recuperar" width="30%" press="pressRecuperar"/>
+								<Label text="" width="10%" design="Bold"></Label>
+								<!--<Button icon="sap-icon://search" type="Default" text="Ir a Band.Solic." width="20%"/>-->
+							</Toolbar >
+							<Toolbar width="100%" class="sapUiTinyMargin" id="idToolbar03">
+								<Label text="Fecha Liq.:" textAlign="Left" width="20%" design="Bold"></Label>
+								<DatePicker id="DTPATR1" valueFormat="yyyyMMdd" displayFormat="dd/MM/yyyy" width="40%"/>
+								<Label text="" width="30%" design="Bold"></Label>
+							</Toolbar >
+							<Toolbar width="100%" class="sapUiTinyMargin" height="auto" id="idToolbar04">
+								<Label text="Comentario" textAlign="Left" width="20%" design="Bold"></Label>
+								<TextArea id="idComentario" width="70%" editable="true" maxLength="30" value="Liquidación 104"
+									placeholder="Ingrese comentario (opcional) ..."></TextArea>
+							</Toolbar >
+						</l:VerticalLayout>
+						<!--	</content>-->
+						<!--</Panel>-->
+						<Panel id="idPanel01" expandable="true" expanded="true" headerText="Datos Solicitud" width="60%" height="100%">
+							<content>
+								<Toolbar width="100%" class="sapUiTinyMargin" id="idToolbar05">
+									<Label id="idTxtCab" text="Txt. Cab.: Ejemplo de solicitud de viaje" textAlign="Left" width="40%" design="Bold"></Label>
+									<ToolbarSpacer></ToolbarSpacer>
+									<Label id="idTipDoc" text="Tipo doc: Viáticos" textAlign="Left" width="30%" design="Bold"></Label>
+									<ToolbarSpacer></ToolbarSpacer>
+									<Label id="idImporte" text="1000 PEN" textAlign="Left" width="20%" design="Bold"></Label>
+								</Toolbar >
+								<Toolbar width="100%" class="sapUiTinyMargin">
+									<Label id="idSolicitante" text="Solicitante: 1600000018" textAlign="Left" width="40%" design="Bold"></Label>
+									<ToolbarSpacer></ToolbarSpacer>
+									<Label id="idNivAprob" text="Niv.Aprob.: CTB-" textAlign="Left" width="30%" design="Bold"></Label>
+									<ToolbarSpacer></ToolbarSpacer>
+									<Label id="idTotalLiq" text="" textAlign="Left" width="20%" design="Bold"></Label>
+								</Toolbar >
+								<Toolbar width="100%" class="sapUiTinyMargin">
+									<Label id="idArea" text="Área: CTB" textAlign="Left" width="40%" design="Bold"></Label>
+									<ToolbarSpacer></ToolbarSpacer>
+									<Label id="idFecSol" text="Fec.Sol.: 24-09-2015" textAlign="Left" width="30%" design="Bold"></Label>
+									<ToolbarSpacer></ToolbarSpacer>
+									<Label id="idSaldo" text="" textAlign="Left" width="20%" design="Bold"></Label>
+								</Toolbar >
+							</content>
+						</Panel>
+					</Toolbar>
+				</content>
+				<Panel expandable="true" expanded="true" headerText="Detalle de liquidación de gastos ({ path: 'myParam>/liquidacionDet/length'})"
+					width="auto">
+					<content>
+						<OverflowToolbar height="auto" width="100%">
+							<Button id="idButtonAgregar" icon="sap-icon://create-form" text="Agregar" enabled="true" press="onAgregarDetLiquidacion"/>
+							<Button id="idButtonEditar" icon="sap-icon://edit-outside" text="Editar" enabled="false" press="onEditarDetLiquidacion"/>
+							<Button id="idButtonEliminar" icon="sap-icon://delete" text="Eliminar" enabled="false" press="onEliminarDetLiquidacion"/>
+							<ToolbarSpacer></ToolbarSpacer>
+							<MessageStrip id="idMessageGuardado" text="Sin liquidación asignada a una solicitud." type="Information" showIcon="true"></MessageStrip>
+						</OverflowToolbar>
+						<HBox justifyContent="Center">
+							<Table id="idLiquidacionDet" inset="false" width="100%"
+								items="{ path: 'myParam>/liquidacionDet',sorter: { path: 'myParam>POS_LIQ2', descending: false }}"
+								noDataText="Sin detalle de gastos asignados">
+								<columns>
+									<Column width="5%" hAlign="Center">
+										<Text text=""/>
+									</Column>
+									<Column width="5%" hAlign="Center">
+										<Text text="Pos."/>
+									</Column>
+									<Column width="10%" demandPopin="true" minScreenWidth="Tablet" hAlign="Center">
+										<Text text="Concepto Pago"/>
+									</Column>
+									<Column width="10%" minScreenWidth="Tablet" demandPopin="true" hAlign="Center">
+										<Text text="Importe"/>
+									</Column>
+									<Column width="10%" hAlign="Center">
+										<Text text="Imp.Mda.SAR"/>
+									</Column>
+									<Column width="10%" hAlign="Center">
+										<Text text="Ruc/DNI"/>
+									</Column>
+									<Column width="10%" hAlign="Center">
+										<Text text="Raz.Social"/>
+									</Column>
+									<Column width="10%" hAlign="Center">
+										<Text text="Tipo Comprobante"/>
+									</Column>
+									<Column width="10%" hAlign="Center">
+										<Text text="Comprobante"/>
+									</Column>
+									<Column width="10%" hAlign="Center">
+										<Text text="Fecha Gasto"/>
+									</Column>
+									<Column width="10%" hAlign="Center">
+										<Text text="Ind.IGV"/>
+									</Column>
+									<Column width="10%" hAlign="Center">
+										<Text text="Texto breve"/>
+									</Column>
+									<Column width="8%" hAlign="Center">
+										<Text text="Estado"/>
+									</Column>
+								</columns>
+								<items>
+									<ColumnListItem>
+										<cells>
+											<CheckBox selected="{myParam>seleccionado}" valueState="Information" select="evtCheckOI"/>
+											<Label text="{myParam>POS_LIQ}" width="100%" textAlign="Left" wrapping="true"/>
+											<Label text="{myParam>CON_GTO}{path: 'myParam>CON_GTO', formatter: '.concpPagoFormato'}" width="100%" textAlign="Left" wrapping="true"/>
+											<ObjectNumber number="{myParam>IMP_GTO}" unit="{myParam>MON_GTO}"/>
+											<!--<Label text="{myParam>IMP_GTO}" width="100%" textAlign="Left"/>-->
+											<ObjectNumber number="{myParam>IMP_GTO_MSAR}" unit="{myParam>MON_GTO_MSAR}"/>
+											<Label text="{myParam>NIF_PROV}" width="100%" textAlign="Center" wrapping="true"/>
+											<Label text="{myParam>RAZ_PROV}" width="100%" textAlign="Center" wrapping="true"/>
+											<Label text="{myParam>TIP_COMP}{path: 'myParam>TIP_COMP', formatter: '.tipComprFormato'}" width="100%" textAlign="Center" wrapping="true"/>
+											<Label text="{myParam>NRO_COMP}" width="100%" textAlign="Center" wrapping="true"/>
+											<Label text="{path: 'myParam>FEC_GTO', formatter: '.fecSolicitudFormato'}" width="100%" textAlign="Center" wrapping="true"/>
+											<Label text="{myParam>IND_IGV_GTO}{path: 'myParam>IND_IGV_GTO', formatter: '.indIGVFormato'}" width="100%" textAlign="Center"
+												wrapping="true"/>
+											<Label text="{myParam>TXT_GTO}" width="100%" textAlign="Center" wrapping="true"/>
+											<ObjectStatus text="{path: 'myParam>EST_LIQD', formatter: '.tipoSolicitudEstado2'}"
+												state="{path: 'myParam>EST_LIQD', formatter: '.tipoSolicitudEstado'}"/>
+										</cells>
+									</ColumnListItem>
+								</items>
+							</Table>
+						</HBox>
+					</content>
+				</Panel>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>

@@ -1,0 +1,1254 @@
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:22.510653] Updated app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd ({"metadata"=>{"annotations"=>{"mta_id"=>"entregasrend", "mta_version"=>"0.0.1", "mta_module"=>"{\"name\":\"entregasrend-approuter\"}", "mta_module_provided_dependencies"=>"[]", "mta_bound_services"=>"[\"entregasrend_html_repo_runtime\",\"entregasrend-xsuaa-service\",\"entregasrend-dest-srv\",\"entregasrend-connectivity-service\"]"}, "labels"=>{"mta_id"=>"9090d8f2766e3fe03b1e7b9597dd3399"}}}) (STDOUT, API)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:59.611801] Uploading app package for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:59.851020] Updated app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.727909] Stopping app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.783201] Cell 41c8e9dc-c7bd-47ae-9c30-abab09404b00 stopping instance e4691af5-c93d-4fe0-7d25-fd8e (STDOUT, CELL)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.954051] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534568] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534609] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534627] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534680] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534699] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.576743] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.576761] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.577149] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.577162] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.580671] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.580687] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.581042] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.581067] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.586592] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.586606] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.618677] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.618700] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.620804] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.620825] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.626203] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.626220] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.627949] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.632454] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.632474] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.633089] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.645814] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.645831] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652125] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652140] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652693] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652724] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.664016] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.664039] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.674855] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.680392] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.693042] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.693053] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.704352] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.704442] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a creating container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.052363] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.116811] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a successfully created container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.457392] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.457404] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.524338] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.302079] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.779347] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.779369] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046685] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046704] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046724] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887277] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887341] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887351] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887452] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.889658] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.896816] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.412686] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a stopping instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.412751] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a destroying container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.475404] Failed to stage build: staging failed (STDERR, API)#
+#2025 08 15 00:08:19.446#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11891#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:18.725992] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a successfully destroyed container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:22.510653] Updated app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd ({"metadata"=>{"annotations"=>{"mta_id"=>"entregasrend", "mta_version"=>"0.0.1", "mta_module"=>"{\"name\":\"entregasrend-approuter\"}", "mta_module_provided_dependencies"=>"[]", "mta_bound_services"=>"[\"entregasrend_html_repo_runtime\",\"entregasrend-xsuaa-service\",\"entregasrend-dest-srv\",\"entregasrend-connectivity-service\"]"}, "labels"=>{"mta_id"=>"9090d8f2766e3fe03b1e7b9597dd3399"}}}) (STDOUT, API)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:59.611801] Uploading app package for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:59.851020] Updated app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.727909] Stopping app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.783201] Cell 41c8e9dc-c7bd-47ae-9c30-abab09404b00 stopping instance e4691af5-c93d-4fe0-7d25-fd8e (STDOUT, CELL)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.954051] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534568] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534609] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534627] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534680] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534699] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.576743] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.576761] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.577149] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.577162] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.580671] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.580687] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.581042] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.581067] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.586592] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.586606] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.618677] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.618700] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.620804] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.620825] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.626203] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.626220] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.627949] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.632454] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.632474] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.633089] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.645814] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.645831] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652125] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652140] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652693] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652724] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.664016] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.664039] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.674855] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.680392] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.693042] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.693053] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.704352] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.704442] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a creating container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.052363] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.116811] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a successfully created container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.457392] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.457404] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.524338] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.302079] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.779347] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.779369] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046685] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046704] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046724] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887277] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887341] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887351] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887452] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.889658] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.896816] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:29.470#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.412686] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a stopping instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.412751] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a destroying container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.475404] Failed to stage build: staging failed (STDERR, API)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:18.725992] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a successfully destroyed container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:21.582068] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151036] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151048] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151062] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151128] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.159889] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.198522] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.198553] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.200929] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.200948] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.202698] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.202719] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.204961] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.204983] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.211086] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.211119] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.224898] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.224959] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.230661] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.230693] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.243758] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.243789] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253352] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253383] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253742] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253766] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.254344] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.254371] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.255875] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.255889] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.277542] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.277575] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.278125] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.278139] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.281092] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.289831] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.298777] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.319361] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.320520] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.320576] Cell e733227d-47e0-4b86-96fb-024c22717880 creating container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.701217] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.753761] Cell e733227d-47e0-4b86-96fb-024c22717880 successfully created container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.042746] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.042812] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.085508] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.816543] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.297616] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.297651] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.557376] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.557409] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.557422] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435257] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435407] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435423] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435533] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.437621] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.444696] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.692265] Cell e733227d-47e0-4b86-96fb-024c22717880 stopping instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.692309] Cell e733227d-47e0-4b86-96fb-024c22717880 destroying container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:29.471#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11903#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.727900] Failed to stage build: staging failed (STDERR, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:22.510653] Updated app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd ({"metadata"=>{"annotations"=>{"mta_id"=>"entregasrend", "mta_version"=>"0.0.1", "mta_module"=>"{\"name\":\"entregasrend-approuter\"}", "mta_module_provided_dependencies"=>"[]", "mta_bound_services"=>"[\"entregasrend_html_repo_runtime\",\"entregasrend-xsuaa-service\",\"entregasrend-dest-srv\",\"entregasrend-connectivity-service\"]"}, "labels"=>{"mta_id"=>"9090d8f2766e3fe03b1e7b9597dd3399"}}}) (STDOUT, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:59.611801] Uploading app package for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:59.851020] Updated app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.727909] Stopping app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.783201] Cell 41c8e9dc-c7bd-47ae-9c30-abab09404b00 stopping instance e4691af5-c93d-4fe0-7d25-fd8e (STDOUT, CELL)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.954051] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534568] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534609] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534627] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534680] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534699] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.576743] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.576761] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.577149] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.577162] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.580671] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.580687] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.581042] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.581067] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.586592] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.586606] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.618677] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.618700] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.620804] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.620825] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.626203] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.626220] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.627949] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.632454] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.632474] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.633089] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.645814] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.645831] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652125] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652140] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652693] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652724] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.664016] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.664039] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.674855] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.680392] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.693042] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.693053] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.704352] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.704442] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a creating container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.052363] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.116811] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a successfully created container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.457392] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.457404] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.524338] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.302079] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.779347] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.779369] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046685] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046704] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046724] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887277] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887341] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887351] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887452] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.889658] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.896816] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.412686] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a stopping instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.412751] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a destroying container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.475404] Failed to stage build: staging failed (STDERR, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:18.725992] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a successfully destroyed container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:21.582068] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151036] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151048] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151062] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151128] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.159889] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.198522] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.198553] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.200929] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.200948] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.202698] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.202719] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.204961] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.204983] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.211086] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.211119] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.224898] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.224959] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.230661] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.230693] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.243758] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.243789] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253352] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253383] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253742] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253766] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.254344] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.254371] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.255875] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.255889] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.277542] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.277575] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.278125] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.278139] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.281092] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.289831] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.298777] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.319361] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.320520] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.320576] Cell e733227d-47e0-4b86-96fb-024c22717880 creating container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.701217] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.753761] Cell e733227d-47e0-4b86-96fb-024c22717880 successfully created container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.042746] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.042812] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.085508] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.816543] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.297616] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.297651] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.557376] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.557409] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.557422] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435257] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435407] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435423] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435533] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.437621] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.444696] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.692265] Cell e733227d-47e0-4b86-96fb-024c22717880 stopping instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.692309] Cell e733227d-47e0-4b86-96fb-024c22717880 destroying container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.727900] Failed to stage build: staging failed (STDERR, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:30.431889] Cell e733227d-47e0-4b86-96fb-024c22717880 successfully destroyed container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:31.496371] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.080295] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.080296] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.080307] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.080343] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.089772] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.101252] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.101277] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.109546] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.109567] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.112571] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.112589] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115049] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115065] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115323] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115339] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115801] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115823] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.448#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.129812] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.129853] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.134531] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.134549] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.149335] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.149369] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.157530] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.157559] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.158452] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.158460] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.158469] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.158475] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.164243] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.164257] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.167034] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.167047] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.174965] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.191831] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.192766] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.193900] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.198388] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.198461] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe creating container for instance 6a01abed-a128-4101-9ef8-4f6ccf205c5c (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.549330] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.608] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe successfully created container for instance 6a01abed-a128-4101-9ef8-4f6ccf205c5c (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:33.029038] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:33.029038] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:33.088232] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:33.783997] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.276536] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.276646] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.530928] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.530949] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.530965] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.561069] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.561149] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.561159] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.561262] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.563480] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.570192] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:38.054325] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe stopping instance 6a01abed-a128-4101-9ef8-4f6ccf205c5c (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:38.054384] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe destroying container for instance 6a01abed-a128-4101-9ef8-4f6ccf205c5c (STDOUT, STG)#
+#2025 08 15 00:08:39.449#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11907#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:38.107270] Failed to stage build: staging failed (STDERR, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:22.510653] Updated app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd ({"metadata"=>{"annotations"=>{"mta_id"=>"entregasrend", "mta_version"=>"0.0.1", "mta_module"=>"{\"name\":\"entregasrend-approuter\"}", "mta_module_provided_dependencies"=>"[]", "mta_bound_services"=>"[\"entregasrend_html_repo_runtime\",\"entregasrend-xsuaa-service\",\"entregasrend-dest-srv\",\"entregasrend-connectivity-service\"]"}, "labels"=>{"mta_id"=>"9090d8f2766e3fe03b1e7b9597dd3399"}}}) (STDOUT, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:59.611801] Uploading app package for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:07:59.851020] Updated app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.727909] Stopping app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.783201] Cell 41c8e9dc-c7bd-47ae-9c30-abab09404b00 stopping instance e4691af5-c93d-4fe0-7d25-fd8e (STDOUT, CELL)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:09.954051] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534568] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534609] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534627] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534680] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.534699] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.576743] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.576761] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.577149] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.577162] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.580671] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.580687] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.581042] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.581067] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.586592] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.586606] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.618677] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.618700] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.620804] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.620825] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.626203] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.626220] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.627949] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.632454] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.632474] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.633089] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.645814] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.645831] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652125] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652140] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652693] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.652724] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.664016] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.664039] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.674855] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.680392] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.693042] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.693053] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.704352] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:10.704442] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a creating container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.052363] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.116811] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a successfully created container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.457392] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.457404] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:11.524338] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.302079] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.779347] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:12.779369] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046685] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046704] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:13.046724] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887277] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887341] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887351] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.887452] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.889658] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:15.896816] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.412686] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a stopping instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.412751] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a destroying container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:16.475404] Failed to stage build: staging failed (STDERR, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:18.725992] Cell 3fbe55c5-2e0b-47f3-b89d-7600a04ce04a successfully destroyed container for instance 834edd5a-6794-4df2-aad3-abf7e04469ac (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:21.582068] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151036] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151048] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151062] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.151128] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.159889] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.198522] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.198553] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.200929] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.200948] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.202698] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.202719] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.204961] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.204983] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.211086] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.211119] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.224898] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.224959] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.230661] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.230693] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.243758] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.243789] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253352] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253383] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253742] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.253766] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.254344] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.254371] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.255875] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.255889] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.277542] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.277575] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.278125] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.278139] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.281092] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.289831] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.298777] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.319361] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.320520] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.320576] Cell e733227d-47e0-4b86-96fb-024c22717880 creating container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.701217] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:22.753761] Cell e733227d-47e0-4b86-96fb-024c22717880 successfully created container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.042746] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.042812] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.085508] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:23.816543] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.297616] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.297651] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.557376] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.557409] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:24.557422] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435257] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435407] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435423] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.435533] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.437621] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.444696] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.692265] Cell e733227d-47e0-4b86-96fb-024c22717880 stopping instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.692309] Cell e733227d-47e0-4b86-96fb-024c22717880 destroying container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:27.727900] Failed to stage build: staging failed (STDERR, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:30.431889] Cell e733227d-47e0-4b86-96fb-024c22717880 successfully destroyed container for instance 9566cc4a-51fe-42a8-86cb-6bc2c423aa96 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:31.496371] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.080295] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.080296] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.080307] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.080343] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.089772] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.101252] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.101277] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.109546] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.109567] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.112571] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.112589] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115049] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115065] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115323] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115339] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115801] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.115823] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.129812] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.129853] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.134531] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.134549] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.149335] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.149369] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.157530] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.157559] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.158452] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.158460] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.158469] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.158475] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.164243] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.164257] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.167034] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.167047] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.174965] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.191831] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.192766] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.193900] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.198388] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.198461] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe creating container for instance 6a01abed-a128-4101-9ef8-4f6ccf205c5c (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.549330] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:32.608] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe successfully created container for instance 6a01abed-a128-4101-9ef8-4f6ccf205c5c (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:33.029038] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:33.029038] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:33.088232] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:33.783997] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.276536] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.276646] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.530928] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.530949] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:34.530965] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.561069] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.561149] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.561159] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.561262] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.563480] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:37.570192] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:38.054325] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe stopping instance 6a01abed-a128-4101-9ef8-4f6ccf205c5c (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:38.054384] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe destroying container for instance 6a01abed-a128-4101-9ef8-4f6ccf205c5c (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:38.107270] Failed to stage build: staging failed (STDERR, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:40.732773] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe successfully destroyed container for instance 6a01abed-a128-4101-9ef8-4f6ccf205c5c (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.159577] Creating build for app with guid dbed5f6f-583d-4bdf-9cac-89d4736975fd (STDOUT, API)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.696105] Downloading zero_trust_sidecar_buildpack_1_10... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.696152] Downloading binary_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.696157] Downloading sap_java_buildpack_jakarta_2_36... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.696190] Downloading sap_java_buildpack_1_115... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.696261] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.733519] Downloaded binary_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.733541] Downloaded sap_java_buildpack_jakarta_2_36 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.733548] Downloading sap_java_buildpack_1_114... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.733580] Downloading staticfile_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.733800] Downloaded sap_java_buildpack_1_115 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.736993] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.737012] Downloading sap_java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.742013] Downloading sap_java_buildpack_jakarta... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.746877] Downloaded zero_trust_sidecar_buildpack_1_10 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.746893] Downloading zero_trust_sidecar_buildpack_1_8... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.759053] Downloaded sap_java_buildpack_1_114 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.759072] Downloading sap_java_buildpack_jakarta_2_35... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.766530] Downloaded zero_trust_sidecar_buildpack_1_8 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.766555] Downloading sap_java_buildpack_jakarta_2_33... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.774433] Downloaded staticfile_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.774452] Downloading zero_trust_sidecar_buildpack_1_9... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.785483] Downloaded sap_java_buildpack_jakarta_2_33 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.785501] Downloading java_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.786032] Downloaded sap_java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.786051] Downloading python_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.788414] Downloaded sap_java_buildpack_jakarta (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.788435] Downloading go_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.791295] Downloaded sap_java_buildpack_jakarta_2_35 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.791309] Downloading zero_trust_sidecar_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.811904] Downloaded python_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.811924] Downloading php_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.812869] Downloaded zero_trust_sidecar_buildpack_1_9 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.812887] Downloading nginx_buildpack... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.817085] Downloaded go_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.830996] Downloaded java_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.831180] Downloaded php_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.834905] Downloaded zero_trust_sidecar_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.837691] Downloaded nginx_buildpack (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:41.837755] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe creating container for instance 27a24b12-e4b8-49ea-8c73-4ba771a42a34 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:42.202747] Security group rules were updated (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:42.252776] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe successfully created container for instance 27a24b12-e4b8-49ea-8c73-4ba771a42a34 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:42.636103] Downloading build artifacts cache... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:42.636115] Downloading app package... (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:42.687477] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:43.390171] Downloaded app package (7.7M) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:43.882068] -----> Nodejs Buildpack version 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:43.882089] [31;1m**WARNING**[0m buildpack version changed from 1.8.34 to 1.8.39 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:44.156737] -----> Bootstrapping python (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:44.156757] -----> Installing python 3.11.13 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:44.156773] Copy [/tmp/buildpacks/0f90194ef648377e/dependencies/28094bfda36b8c744219390b5b628ee3/python_3.11.13_linux_x64_cflinuxfs4_49160849.tgz] (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:47.013741] -----> Installing binaries (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:47.013862] engines.node (package.json): 18.20.5 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:47.013875] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:47.013934] [31;1m**ERROR**[0m Unable to install node: no match found for 18.20.5 in [18.20.7 18.20.8 20.19.2 20.19.3 22.14.0 22.16.0 24.3.0] (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:47.015997] Failed to compile droplet: Failed to run all supply scripts: exit status 14 (STDERR, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:47.021959] Exit status 223 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:47.561999] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe stopping instance 27a24b12-e4b8-49ea-8c73-4ba771a42a34 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:47.562040] Cell 5b559487-9c3c-493a-976b-104f4bcc0bbe destroying container for instance 27a24b12-e4b8-49ea-8c73-4ba771a42a34 (STDOUT, STG)#
+#2025 08 15 00:08:49.426#Z#DEBUG#c54dffa2-796b-11f0-bfa7-eeee0a840bde.entregasrend-approuter#flowable-async-job-executor-thread-11911#
+[PollStageAppStatusExecution] dbed5f6f-583d-4bdf-9cac-89d4736975fd [2025-08-15T00:08:47.599368] Failed to stage build: staging failed (STDERR, API)#

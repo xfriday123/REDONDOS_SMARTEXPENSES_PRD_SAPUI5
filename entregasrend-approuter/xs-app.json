@@ -1,0 +1,62 @@
+{
+    "welcomeFile": "/index.html",
+    "logout": {
+        "logoutEndpoint": "/logout",
+        "logoutPage": "/index.html"
+    },
+    "authenticationMethod": "route",
+    "routes": [
+        {
+            "source": "^/cpbl/(.*)$",
+            "target": "/$1",
+            "destination": "Capblsrv"
+        },
+        {
+            "source": "^/odataent/odata2.svc/(.*)$",
+            "target": "/$1",
+            "destination": "Capdbsrvrdoser_prd"
+        },
+        {
+            "source": "^/rfcprov/(.*)$",
+            "target": "/$1",
+            "destination": "SWD_PRD_300_RDOS"
+        },
+        {
+            "source": "^/webService/(.*)$",
+            "target": "/wstest/getRuc.jsp",
+            "authenticationType": "none",
+            "destination": "web_service_ruc"
+        },
+        {
+            "source": "^/resources/(.*)$",
+            "target": "/nsrdosuientregasrend/resources/$1",
+            "authenticationType": "none",
+            "destination": "ui5"
+        },
+        {
+            "source": "^/test-resources/(.*)$",
+            "target": "/nsrdosuientregasrend/test-resources/$1",
+            "authenticationType": "none",
+            "destination": "ui5"
+        },
+        {
+            "source": "^(.*)$",
+            "target": "/nsrdosuientregasrend/$1",
+            "service": "html5-apps-repo-rt",
+            "authenticationType": "xsuaa"
+        },
+        {
+            "source": "^/logout$",
+            "target": "/nsrdosuientregasrend/logout",
+            "service": "html5-apps-repo-rt",
+            "authenticationType": "none"
+        },
+        {
+            "source": "^/logout.html$",
+            "target": "/nsrdosuientregasrend/logout.html",
+            "service": "html5-apps-repo-rt",
+            "authenticationType": "none",
+            "cacheControl": "no-cache, no-store, must-revalidate"
+        }
+    ]
+}

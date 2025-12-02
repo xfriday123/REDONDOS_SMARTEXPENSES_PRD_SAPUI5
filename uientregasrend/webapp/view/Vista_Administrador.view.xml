@@ -1,0 +1,351 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"
+	controllerName="nsrdos.uientregasrend.controller.Vista_Administrador" xmlns:html="http://www.w3.org/1999/xhtml"
+	xmlns:layout="sap.ui.layout" xmlns:a="sap.f" xmlns:tab="sap.ui.table">
+	<App>
+		<pages>
+			<Page title=" Administración de datos" showNavButton="false">
+				<customHeader>
+					<Bar>
+						<contentLeft>
+							<Button id="idNav" icon="sap-icon://nav-back" press="btnInicio" type="Emphasized"/>
+						</contentLeft>
+						<contentMiddle>
+							<Title level="H3" text="Administración de datos"/>
+						</contentMiddle>
+					</Bar>
+				</customHeader>
+				<content>
+					<IconTabBar id="idTabBarFac" expanded="true" class="sapUiResponsiveContentPadding">
+						<items>
+							<IconTabFilter key="centro" text="Centro costos" count="{myParam>/centroCostoSolicitud/length}" icon="sap-icon://lead">
+								<content>
+									<tab:Table id="idTablaCentroCost" sort="sortDeliveryDate" rows="{ path: 'myParam>/centroCostoSolicitud'}" visibleRowCount="11"
+										showNoData="No se hallaron centros de costos." width="100%">
+										<tab:toolbar>
+											<Toolbar>
+												<core:Icon src="sap-icon://activity-items" alt="Cart" size="1.25rem"/>
+												<Title text="Tabla de centro de costos ({myParam>/centroCostoSolicitud/length})" titleStyle="H3"/>
+												<ToolbarSpacer/>
+												<SearchField id="idFiltroBusq01" width="50%" placeholder="Filtrar centro de costo ..." liveChange="onSearchCentro"/>
+												<Button text="Añadir centro de costos" type="Emphasized" icon="sap-icon://sys-add" press="onPressCrearCentroCosto"/>
+												<Button text="Descargar excel" type="Emphasized" icon="sap-icon://excel-attachment" press=".onPressExcelCentroCosto('/centroCostoSolicitud','ReporteCentroCosto')"/>
+											</Toolbar>
+										</tab:toolbar>
+										<tab:noData>
+											<Link class="sapUiMediumMargin" text="No se hallaron los centros de costos."/>
+										</tab:noData>
+										<tab:columns>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="ID"/>
+												<tab:template>
+													<Label text="{myParam>id}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="Descripción"/>
+												<tab:template>
+													<Label text="{myParam>des}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="20%" hAlign="Center">
+												<Text text="Acción"/>
+												<tab:template>
+													<Button text="Eliminar" icon="sap-icon://delete" type="Reject" press=".pressEliminarCentroCosto($event)"/>
+												</tab:template>
+											</tab:Column>
+										</tab:columns>
+									</tab:Table>
+								</content>
+							</IconTabFilter>
+							<IconTabFilter key="area" text="Área" count="{myParam>/areaSolicitud/length}" icon="sap-icon://citizen-connect">
+								<content>
+									<tab:Table id="idTableArea" sort="sortDeliveryDate" rows="{ path: 'myParam>/areaSolicitud'}" visibleRowCount="11"
+										showNoData="No se hallaron las áreas." width="100%">
+										<tab:toolbar>
+											<Toolbar>
+												<core:Icon src="sap-icon://citizen-connect" alt="Cart" size="1.25rem"/>
+												<Title text="Tabla de áreas ({myParam>/areaSolicitud/length})" titleStyle="H3"/>
+												<ToolbarSpacer/>
+												<Button text="Añadir área" type="Emphasized" icon="sap-icon://sys-add" press="onPressCrearArea"/>
+												<Button text="Descargar excel" type="Emphasized" icon="sap-icon://excel-attachment" press=".onPressExcelCentroCosto('/areaSolicitud','ReporteArea')"/>
+											</Toolbar>
+										</tab:toolbar>
+										<tab:noData>
+											<Link class="sapUiMediumMargin" text="No se hallaron las áreas."/>
+										</tab:noData>
+										<tab:columns>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="ID"/>
+												<tab:template>
+													<Label text="{myParam>id}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="Descripción"/>
+												<tab:template>
+													<Label text="{myParam>des}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="20%" hAlign="Center">
+												<Text text="Acción"/>
+												<tab:template>
+													<Button text="Eliminar" icon="sap-icon://delete" type="Reject" press=".pressEliminarArea($event)"/>
+												</tab:template>
+											</tab:Column>
+										</tab:columns>
+									</tab:Table>
+								</content>
+							</IconTabFilter>
+							<IconTabFilter key="cajaChica" text="Caja chica" count="{myParam>/cajaChica/length}" icon="sap-icon://sap-box">
+								<content>
+									<tab:Table id="idTableCaja" sort="sortDeliveryDate" rows="{ path: 'myParam>/cajaChica'}" visibleRowCount="11"
+										showNoData="No se hallaron las cajas chicas." width="100%">
+										<tab:toolbar>
+											<Toolbar>
+												<core:Icon src="sap-icon://sap-box" alt="Cart" size="1.25rem"/>
+												<Title text="Tabla de cajas chicas ({myParam>/cajaChica/length})" titleStyle="H3"/>
+												<ToolbarSpacer/>
+												<Button text="Añadir caja chica" type="Emphasized" icon="sap-icon://sys-add" press="onPressCrearCajaChica"/>
+												<Button text="Descargar excel" type="Emphasized" icon="sap-icon://excel-attachment" press=".onPressExcelCentroCosto('/cajaChica','ReporteCajaChica')"/>
+											</Toolbar>
+										</tab:toolbar>
+										<tab:noData>
+											<Link class="sapUiMediumMargin" text="No se hallaron las cajas chicas."/>
+										</tab:noData>
+										<tab:columns>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="ID"/>
+												<tab:template>
+													<Label text="{myParam>id}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="Descripción"/>
+												<tab:template>
+													<Label text="{myParam>des}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="20%" hAlign="Center">
+												<Text text="Acción"/>
+												<tab:template>
+													<Button text="Eliminar" icon="sap-icon://delete" type="Reject" press=".pressEliminarCaja($event)"/>
+												</tab:template>
+											</tab:Column>
+										</tab:columns>
+									</tab:Table>
+								</content>
+							</IconTabFilter>
+							<IconTabFilter key="comprobante" text="Comprobante" count="{myParam>/comprobante/length}" icon="sap-icon://sales-order-item">
+								<content>
+									<tab:Table id="idTableComprobante" sort="sortDeliveryDate" rows="{ path: 'myParam>/comprobante'}" visibleRowCount="11"
+										showNoData="No se hallaron los comprobantes." width="100%">
+										<tab:toolbar>
+											<Toolbar>
+												<core:Icon src="sap-icon://sales-order-item" alt="Cart" size="1.25rem"/>
+												<Title text="Tabla de comprobantes ({myParam>/comprobante/length})" titleStyle="H3"/>
+												<ToolbarSpacer/>
+												<Button text="Añadir comprobante" type="Emphasized" icon="sap-icon://sys-add" press="onPressCreaComprobante"/>
+												<Button text="Descargar excel" type="Emphasized" icon="sap-icon://excel-attachment" press=".onPressExcelCentroCosto('/comprobante','ReporteComprobante')"/>
+											</Toolbar>
+										</tab:toolbar>
+										<tab:noData>
+											<Link class="sapUiMediumMargin" text="No se hallaron los comprobantes."/>
+										</tab:noData>
+										<tab:columns>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="ID"/>
+												<tab:template>
+													<Label text="{myParam>id}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="Descripción"/>
+												<tab:template>
+													<Label text="{myParam>des}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="20%" hAlign="Center">
+												<Text text="Acción"/>
+												<tab:template>
+													<Button text="Eliminar" icon="sap-icon://delete" type="Reject" press=".pressEliminarComprobante($event)"/>
+												</tab:template>
+											</tab:Column>
+										</tab:columns>
+									</tab:Table>
+								</content>
+							</IconTabFilter>
+							<IconTabFilter key="conceptoPago" text="Con. Pago" count="{myParam>/conceptoPago/length}" icon="sap-icon://travel-expense-report">
+								<content>
+									<tab:Table id="idTableConceptoPago" sort="sortDeliveryDate" rows="{ path: 'myParam>/conceptoPago'}" visibleRowCount="11"
+										showNoData="No se hallaron los conceptos de pago." width="100%">
+										<tab:toolbar>
+											<Toolbar>
+												<core:Icon src="sap-icon://travel-expense-report" alt="Cart" size="1.25rem"/>
+												<Title text="Tabla de conceptos de pago ({myParam>/conceptoPago/length})" titleStyle="H3"/>
+												<ToolbarSpacer/>
+												<Button text="Añadir concepto de pago" type="Emphasized" icon="sap-icon://sys-add" press="onPressCreaConceptoPago"/>
+												<Button text="Descargar excel" type="Emphasized" icon="sap-icon://excel-attachment" press=".onPressExcelCentroCosto('/conceptoPago','ReporteConceptoPago')"/>
+											</Toolbar>
+										</tab:toolbar>
+										<tab:noData>
+											<Link class="sapUiMediumMargin" text="No se hallaron los conceptos de pago."/>
+										</tab:noData>
+										<tab:columns>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="ID"/>
+												<tab:template>
+													<Label text="{myParam>id}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="40%" hAlign="Center">
+												<Text text="Descripción"/>
+												<tab:template>
+													<Label text="{myParam>des}"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="20%" hAlign="Center">
+												<Text text="Acción"/>
+												<tab:template>
+													<Button text="Eliminar" icon="sap-icon://delete" type="Reject" press=".pressEliminarConceptoPago($event)"/>
+												</tab:template>
+											</tab:Column>
+										</tab:columns>
+									</tab:Table>
+								</content>
+							</IconTabFilter>
+							<IconTabFilter key="usuario" text="Usuario Login" count="{myParam>/usuariosADM/length}" icon="sap-icon://customer-and-supplier"
+								iconColor="Negative">
+								<content>
+									<tab:Table id="idTableUsuarios" sort="sortDeliveryDate" rows="{ path: 'myParam>/usuariosADM'}" visibleRowCount="11"
+										showNoData="No se hallaron los usuarios." width="100%">
+										<tab:toolbar>
+											<Toolbar>
+												<core:Icon src="sap-icon://customer-and-supplir" alt="Cart" size="1.25rem"/>
+												<Title text="Tabla usuarios ({myParam>/usuariosADM/length})" titleStyle="H3"/>
+												<ToolbarSpacer/>
+												<SearchField id="idFiltroBusq02" width="50%" placeholder="Filtrar usuario ..." liveChange="onSearchUsuario"/>
+												<Button text="Añadir usuario" type="Emphasized" icon="sap-icon://sys-add" press="onPressCreaUsuarios"/>
+												<Button text="Descargar excel" type="Emphasized" icon="sap-icon://excel-attachment" press="onPressExcelUsuarios"/>
+											</Toolbar>
+										</tab:toolbar>
+										<tab:noData>
+											<Link class="sapUiMediumMargin" text="No se hallaron los usuarios."/>
+										</tab:noData>
+										<tab:columns>
+											<tab:Column width="15%" hAlign="Center">
+												<Text text="Login web"/>
+												<tab:template>
+													<Label text="{myParam>USR_LOGIN}" wrapping="true"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="15%" hAlign="Center">
+												<Text text="Área"/>
+												<tab:template>
+													<Label text="{path: 'myParam>AREA', formatter: '.areaFormato'}" wrapping="true"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="15%" hAlign="Center">
+												<Text text="Bandeja de solicitudes"/>
+												<tab:template>
+													<a:Avatar src="sap-icon://sap-box" displaySize="XS" visible="{path: 'myParam>BAND_S_CHECK',formatter: '.txtVisibleForm'}"
+														displayShape="Square"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="15%" hAlign="Center">
+												<Text text="Bandeja de anticipos"/>
+												<tab:template>
+													<a:Avatar src="sap-icon://travel-expense" displaySize="XS" visible="{path: 'myParam>BAND_A_CHECK',formatter: '.txtVisibleForm'}"
+														displayShape="Square"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="20%" hAlign="Center">
+												<Text text="Liberador de anticipos/liquidaciones"/>
+												<tab:template>
+													<a:Avatar src="sap-icon://travel-expense-report" displaySize="XS" visible="{path: 'myParam>LIB_CHECK',formatter: '.txtVisibleForm'}"
+														displayShape="Square"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="15%" hAlign="Center">
+												<Text text="Bandeja de liquidaciones"/>
+												<tab:template>
+													<a:Avatar src="sap-icon://batch-payments" displaySize="XS" visible="{path: 'myParam>BAND_L_CHECK',formatter: '.txtVisibleForm'}"
+														displayShape="Square"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="15%" hAlign="Center">
+												<Text text="Administrador de datos"/>
+												<tab:template>
+													<a:Avatar src="sap-icon://key-user-settings" displaySize="XS" visible="{path: 'myParam>ADM_DATOS',formatter: '.txtVisibleForm'}"
+														displayShape="Square"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="25%" hAlign="Center">
+												<Text text="Acción"/>
+												<tab:template>
+													<Toolbar height="auto">
+														<Button tooltip="Editar usuario" icon="sap-icon://edit" type="Accept" press=".onPressEditarUsuarios($event)"/>
+														<Button tooltip="Eliminar usuario" icon="sap-icon://delete" type="Reject" press=".pressEliminarUsuario($event)"/>
+														<Button tooltip="Ingresar usuario rendidor" icon="sap-icon://customer-and-supplier" type="Attention" press=".obtenerUsuariosRENDUNI($event)"/>
+													</Toolbar>
+												</tab:template>
+											</tab:Column>
+										</tab:columns>
+									</tab:Table>
+								</content>
+							</IconTabFilter>
+								<IconTabFilter key="ruc" text="Servicio RUC"  icon="sap-icon://building"
+								iconColor="Negative">
+								<content>
+									<Toolbar>
+											<Title level="H3" text="Validación de RUC:"/>
+												<SegmentedButton id="idSegmentRuc" selectedKey="inh" selectionChange="changeServicioRUC">
+					<items>
+						<SegmentedButtonItem text="Habilitado" key="hab" icon="sap-icon://connected"/>
+						<SegmentedButtonItem text="Deshabilitado" key="inh" icon="sap-icon://disconnected"/>
+					</items>
+				</SegmentedButton>
+									</Toolbar>
+								</content>
+							</IconTabFilter>
+							<IconTabFilter key="usuarioRend" text="Usuario Rendidor" count="{myParam>/usuariosADMREND/length}" icon="sap-icon://customer-and-supplier" iconColor="Negative">
+								<content>
+									<tab:Table id="idTableUsuariosrend" sort="sortDeliveryDate" rows="{ path: 'myParam>/usuariosADMREND'}" visibleRowCount="11" showNoData="No se hallaron los usuarios." width="100%">
+										<tab:toolbar>
+											<Toolbar>
+												<core:Icon src="sap-icon://customer-and-supplir" alt="Cart" size="1.25rem"/>
+												<Title text="Tabla usuarios ({myParam>/usuariosADMREND/length})" titleStyle="H3"/>
+												<ToolbarSpacer/>
+												<SearchField id="idFiltroBusq02rend" width="50%" placeholder="Filtrar usuario ..." liveChange="onSearchUsuariorend"/>
+												<Button text="Añadir usuario" type="Emphasized" icon="sap-icon://sys-add" press="onPressCreaUsuariosrend"/>
+												<Button text="Descargar excel" type="Emphasized" icon="sap-icon://excel-attachment" press="onPressExcelUsuariosrend"/>
+											</Toolbar>
+										</tab:toolbar>
+										<tab:noData>
+											<Link class="sapUiMediumMargin" text="No se hallaron los usuarios."/>
+										</tab:noData>
+										<tab:columns>
+											<tab:Column width="15%" hAlign="Center">
+												<Text text="Usuario"/>
+												<tab:template>
+													<Label text="{myParam>USR_SAP}" wrapping="true"/>
+												</tab:template>
+											</tab:Column>
+											<tab:Column width="15%" hAlign="Center">
+												<Text text="Acción"/>
+												<tab:template>
+													<Toolbar height="auto">
+														<Button text="Eliminar" tooltip="Eliminar usuario" icon="sap-icon://delete" type="Reject" press=".pressEliminarUsuariorend($event)"/>
+													</Toolbar>
+												</tab:template>
+											</tab:Column>
+										</tab:columns>
+									</tab:Table>
+								</content>
+							</IconTabFilter>
+						</items>
+					</IconTabBar>
+				</content>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>

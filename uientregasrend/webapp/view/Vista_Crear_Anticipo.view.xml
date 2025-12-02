@@ -1,0 +1,101 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:l="sap.ui.layout"
+	controllerName="nsrdos.uientregasrend.controller.Vista_Crear_Anticipo" xmlns:html="http://www.w3.org/1999/xhtml">
+	<App>
+		<pages>
+			<Page title="Title">
+				<customHeader>
+					<OverflowToolbar height="auto" width="100%">
+						<Button id="idNav" icon="sap-icon://nav-back" press="pressVolver"/>
+						<ToolbarSpacer></ToolbarSpacer>
+						<Title level="H3" text="Creación de anticipo"/>
+						<core:Icon src="sap-icon://customer-financial-fact-sheet" class="size2" color="#d10a0a"></core:Icon>
+						<ToolbarSpacer></ToolbarSpacer>
+					</OverflowToolbar>
+				</customHeader>
+				<content>
+					<OverflowToolbar height="auto" width="100%">
+						<ToolbarSpacer></ToolbarSpacer>
+						<Button icon="sap-icon://search" type="Emphasized" text="Band. Anticipos"/>
+						<Button icon="sap-icon://search" type="Emphasized" text="Band. Solicitudes"/>
+						<Button icon="sap-icon://save" type="Emphasized" id="idButtonGuardar" text="Guardar" press="pressGuardar"/>
+					</OverflowToolbar>
+					<ObjectHeader id="oh1" binding="{path : 'myParam>/solicitudSeleccionada'}" responsive="true" fullScreenOptimized="false"
+						icon="sap-icon://sap-box" title="{myParam>MOT_SOL}" backgroundDesign="Translucent" number="Nro. {myParam>NRO_SOL}"
+						intro="Solicitante: {myParam>USR_SOL}">
+						<attributes>
+							<ObjectAttribute text="{path: 'myParam>FEC_SOL', formatter: '.fecSolicitudFormato'}" title="Fec. Solicitud"/>
+							<ObjectAttribute text="{path: 'myParam>WERKS', formatter: '.areaFormato'}" title="Área"/>
+						</attributes>
+						<statuses>
+							<ObjectStatus title="Tipo de solicitud" text="{path: 'myParam>TIP_SOL', formatter: '.tipoSolicitudFormato2'}"
+								state="{path: 'myParam>TIP_SOL', formatter: '.tipoSolicitudFormato1'}"/>
+							<ObjectStatus title="Estado" text="{path: 'myParam>EST_SOL', formatter: '.tipoSolicitudEstado2'}"
+								state="{path: 'myParam>EST_SOL', formatter: '.tipoSolicitudEstado'}"/>
+						</statuses>
+					</ObjectHeader>
+					<Panel expandable="true" expanded="true" headerText="Información de anticipo a generar" width="auto" class="sapUiResponsiveMargin">
+						<content>
+							<Toolbar width="100%" class="sapUiTinyMargin">
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label text="Tipo de solicitud" textAlign="End" width="15%" design="Bold"></Label>
+								<Label text="{path : 'myParam>/solicitudSeleccionada/TIP_SOL', formatter: '.tipoSolicitudFormato2'}" textAlign="Center" width="20%"
+									design="Standard"></Label>
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label text="Texto Cabecera" textAlign="End" width="10%" design="Bold"></Label>
+								<Input id="idCabecera" width="20%" editable="true" placeholder="Ingrese cabecera (100) ..." maxLength="100"></Input>
+								<ToolbarSpacer></ToolbarSpacer>
+							</Toolbar >
+							<Toolbar width="100%" class="sapUiTinyMargin" height="auto">
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label text="Nro de anticipo" textAlign="End" width="15%" design="Bold"></Label>
+								<Label id="idNroAnticipo" text="" textAlign="Center" width="20%" design="Standard"></Label>
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label text="Detalle Req." textAlign="End" width="10%" design="Bold"></Label>
+								<TextArea id="idDetPago" width="20%" editable="true" placeholder="Ingrese detalle de requerimiento (200) ..." maxLength="200"></TextArea>
+								<ToolbarSpacer></ToolbarSpacer>
+							</Toolbar >
+							<Toolbar width="100%" class="sapUiTinyMargin" height="auto">
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label text="Fecha de anticipo" textAlign="End" width="15%" design="Bold"></Label>
+								<DatePicker id="DTPATR1" valueFormat="yyyyMMdd" displayFormat="dd/MM/yyyy" width="20%"/>
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label id="idTit01" text="Tipo de anticipo" textAlign="End" width="10%" design="Bold"></Label>
+								<ComboBox id="idComboTipAnt" width="20%" items="{myParam>/tipoAntCajaChica}" placeholder="--- Sel. Tip.Ant. ---" selectionChange="evtTipAnt">
+									<core:ListItem key="{myParam>id}" text="{myParam>id} - {myParam>des}"/>
+								</ComboBox>
+								<Label id="idBloque01" text="" width="10%"></Label>
+								<Label id="idBloque02" text="" width="20%"></Label>
+								<ToolbarSpacer></ToolbarSpacer>
+							</Toolbar >
+							<Toolbar width="100%" class="sapUiTinyMargin" height="auto">
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label text="Vía de pago" textAlign="End" width="15%" design="Bold"></Label>
+								<ComboBox id="idComboTipSol" width="20%" items="{myParam>/tipSoli}" placeholder="--- Sel. Tipo de pago ---">
+									<core:ListItem key="{myParam>id}" text="{myParam>id} - {myParam>descripcion}"/>
+								</ComboBox>
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label id="idTit02" text="Importe" textAlign="End" width="10%" design="Bold"></Label>
+								<Input id="idImporte" type="Number" width="12%" editable="true" placeholder="Ingrese importe (10) ..." maxLength="10"></Input>
+								<ComboBox id="idImporteMoneda" width="8%" items="{myParam>/moneda}" placeholder="--- Sel. Mon. ---">
+									<core:ListItem key="{myParam>id}" text="{myParam>id} - {myParam>descripcion}"/>
+								</ComboBox>
+								<ToolbarSpacer></ToolbarSpacer>
+							</Toolbar >
+							<Toolbar width="100%" class="sapUiTinyMargin" height="auto">
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label text="" width="15%"></Label>
+								<Label text="" width="20%"></Label>
+								<ToolbarSpacer></ToolbarSpacer>
+								<Label id="idTit03" text="Liquidación" textAlign="End" width="10%" design="Bold"></Label>
+								<ComboBox id="idComboLiq" width="20%" items="{myParam>/listaAnticipoCCH}" placeholder="--- Sel. Liq. ---" selectionChange="evtLiq">
+									<core:ListItem key="{myParam>NRO_LIQ}" text="{myParam>NRO_LIQ} - {myParam>TXT_EST}"/>
+								</ComboBox>
+								<ToolbarSpacer></ToolbarSpacer>
+							</Toolbar >
+						</content>
+					</Panel>
+				</content>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>

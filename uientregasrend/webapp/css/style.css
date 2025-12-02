@@ -1,0 +1,255 @@
+/* Enter your custom styles here */
+.sapMNavItem.sapMPage {
+    background-image: url("fondo_entrega_rendir.jpeg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  top: 0;
+  left: 0;
+/*    display: block;*/
+  height: 100%;
+}
+.sapMTileCnt.News {
+  background-color: rgba(179, 9, 9, 0.85);
+}
+.size2 {
+  font-size: 1.5rem;
+}
+.sapMNCIconImage {
+  position: relative;
+  float: left;
+  padding-right: 0.375rem;
+  font-size: 1.75rem;
+  line-height: 1.65rem;
+  height: 1.75rem;
+  width: 1.75rem;
+  margin-top: 0.625rem;
+  vertical-align: top;
+  font-family: "72","72full",Arial,Helvetica,sans-serif;
+  font-weight: normal;
+  color: #e40000;
+  float: none;
+}
+.sapMImageContentImageIcon.sapUiIcon {
+  font-size: 1.75rem;
+  color: #e40000;
+  padding-bottom: 0.5rem;
+}
+.sapMGT {
+  display: inline-block;
+  border-radius: 0.25rem;
+  position: relative;
+  outline: none;
+  box-sizing: border-box;
+  background-position: 0;
+  background: #ffffffe6;
+  border: 1px solid transparent;
+  box-shadow: 0 0 0 0.0625rem rgba(0,0,0,0.1), 0 0.125rem 0.5rem 0 rgba(0,0,0,0.1);
+  vertical-align: top;
+}
+span.sapMBtnInner.sapMBtnEmphasized {
+ background-image: none;
+  background-color: #d10a0a;
+  border-color: #d10a0a;
+  color: #ffffff;
+  text-shadow: 0 0 0.125rem transparent;
+}
+
+.miVistabtnEditar span.sapMBtnInner.sapMBtnEmphasized {
+  background-image: none;
+  background-color: #0acad1;
+  border-color: #0acad1;
+  color: #ffffff;
+}
+
+
+.sapMBtnIcon {
+  font-size: 1.375rem;
+  line-height: 2.375rem;
+  width: 2.375rem;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  vertical-align: top;
+  max-height: 2.375rem;
+  color: #d10a0a;
+}
+
+
+.miToolbar{
+  /*height: 2.75rem;*/
+  /*padding: 0 0.5rem;*/
+  background: white;
+}
+
+
+
+/*.miPanel {*/
+/*    background-color: #f6faff;*/
+/*}*/
+
+/*.miPanel.sapMPanelBGTranslucent {*/
+/*    background-color: #e0ebff !important;*/
+/*}*/
+/*.miPanel {*/
+/*    background-color: #e0ebff !important;*/
+/*}*/
+/*.sapMPanelBGTranslucent.miPanel {*/
+/*    background-color: #e0ebff !important;*/
+/*}*/
+
+
+.miPanel .sapMPanelContent:not(.sapMPanelBGTransparent) {
+  border-bottom: 1px solid #d9d9d9;
+  background-color: #ffebeb;
+}
+
+
+
+
+
+.sapMTBStandard {
+  border-bottom: 0px solid #d9d9d9;
+}
+.miTituloBlanco{
+  color: #ffffff;
+  font-size: 0.975rem;
+  font-family: "72","72full",Arial,Helvetica,sans-serif;
+  font-weight: normal;
+  display: inline-block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  cursor: text;
+}
+.sapMMessageToast {
+  box-sizing: border-box;
+  position: absolute;
+  /* max-width: 100%; */
+  word-wrap: break-word;
+  text-align: center;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: pre-line;
+  font-size: 0.875rem;
+  font-family: "72","72full",Arial,Helvetica,sans-serif;
+  font-weight: normal;
+  padding: 1rem;
+  background: #a21212;
+  color: #ffffff;
+  box-shadow: 0 0 0 0.0625rem rgba(0,0,0,0.15), 0 0.625rem 1.875rem 0 rgba(0,0,0,0.3);
+  border-radius: 0.25rem;
+}
+.sapMIBar.sapMHeader-CTX {
+  color: #32363a;
+  background-color: #ffcfcfd9 !important;
+  filter: none;
+  background-image: none;
+}
+
+
+
+/* ESTILOS DEL PANEL DESPLEGABLE */
+.sapMPanel>.sapMPanelHdr, .sapMPanelWrappingDiv, .sapMPanelWrappingDivTb {
+  border-bottom: 1px solid #d9d9d9;
+  background-color: #d10a0a;
+}
+.sapMPanel .sapMPanelHdr {
+  line-height: 2.75rem;
+  height: 2.75rem;
+  font-family: "72","72full",Arial,Helvetica,sans-serif;
+  font-size: 1rem;
+  font-weight: normal;
+  color: #ffffff;
+}
+.sapMPanelExpandableIcon {
+  margin: 0;
+  width: 2.75rem;
+  line-height: 2.75rem;
+  color: #ffffff;
+}
+.sapMPanelBGTranslucent {
+  background-color: white;
+}
+.sapMOHRIcon .sapUiIcon {
+  font-family: SAP-icons;
+  font-size: 2.5rem;
+  font-weight: normal;
+  color: #b50000;
+}
+
+
+html.sap-tablet .sapMDialog, html.sap-desktop .sapMDialog {
+  background-color: white;
+  min-width: 20rem;
+}
+.sapMObjLIcon {
+  margin-top: 2px;
+  color: #d10a0a;
+}
+.sapMTB-Transparent-CTX .sapMLabel.crumbArrow {
+  margin-right: 0;
+}
+
+.sapMTB-Transparent-CTX .sapMText.crumbLast {
+  font-size: 0.875rem;
+  text-shadow: none;
+}
+
+
+
+
+
+.masterStyle{
+  width:100%;
+}
+
+
+
+
+.miVistaLabelTitulo {
+  font-size: xx-large;
+}
+
+.miVistaInputUsuario .sapMInputBaseContentWrapper {
+  width: 100%;
+  border: 2px solid #aaa;
+  border-radius: 4px;
+  margin: 8px 0;
+  outline: none;
+  padding: 8px;
+  box-sizing: border-box;
+  transition: .3s;
+}
+
+.styleVisualizarPass {
+  cursor: pointer;
+  padding-top: 12px;
+}
+
+.styleGeneratecaptcha {
+  color: yellow;
+  text-decoration: line-through;
+  text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+  font-size: 28px;
+  padding-right: 21px;
+  -webkit-touch-callout: none;
+  /* iOS Safari */
+  -webkit-user-select: none;
+  /* Safari */
+  -khtml-user-select: none;
+  /* Konqueror HTML */
+  -moz-user-select: none;
+  /* Old versions of Firefox */
+  -ms-user-select: none;
+  /* Internet Explorer/Edge */
+  user-select: none;
+  /* Non-prefixed version, currently
+                                supported by Chrome, Opera and Firefox */
+}
+
+.styleTextoFooter {
+  font-style: oblique;
+}

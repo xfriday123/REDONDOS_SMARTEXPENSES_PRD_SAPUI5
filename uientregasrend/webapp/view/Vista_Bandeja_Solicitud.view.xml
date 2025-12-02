@@ -1,0 +1,63 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:tab="sap.ui.table"
+	controllerName="nsrdos.uientregasrend.controller.Vista_Bandeja_Solicitud" xmlns:html="http://www.w3.org/1999/xhtml">
+	<App>
+		<pages>
+			<Page >
+				<customHeader>
+					<Bar>
+						<contentLeft>
+							<Button id="idNav" icon="sap-icon://nav-back" press="pressVolver"/>
+						</contentLeft>
+						<contentMiddle>
+							<Toolbar>
+								<Title level="H3" text="Bandeja de solicitudes"/>
+								<core:Icon src="sap-icon://sap-box" class="size2" color="#d10a0a"></core:Icon>
+							</Toolbar>
+						</contentMiddle>
+					</Bar>
+				</customHeader>
+				<content>
+				
+					<List id="idTablaSolicitud" items="{myParam>/badejaSolicitud}" mode="MultiSelect" includeItemInSelection="true" sticky="HeaderToolbar">
+							<headerToolbar>
+									<OverflowToolbar height="auto" width="100%" class="sapUiTinyMargin">
+						<Label text="Tabla de solicitudes ({ path: 'myParam>/badejaSolicitud/length'})" design="Bold" class="miTituloBlanco"/>
+						<ToolbarSpacer></ToolbarSpacer>
+						<ComboBox id="idTipoDoc" editable="true" items="{ path: 'myParam>/estadoBandejaS'}" selectionChange="onSelectEstado"
+							placeholder="- Seleccione tipo de documento-" required="true" width="200px">
+							<core:Item key="{myParam>id}" text="{myParam>id} - {myParam>des}"/>
+						</ComboBox>
+						<SearchField id="idFiltroBusq" width="200px" placeholder="Filtrar solicitud ..." liveChange="onSearchSol"/>
+						<Button id="idBotonDetalle" icon="sap-icon://business-one" press=".onVerificarAccion('detalle')" type="Emphasized" text="Detalle"/>
+						<Button id="idBotonCrearAnt" icon="sap-icon://customer-financial-fact-sheet" press=".onVerificarAccion('crear')" type="Emphasized" text="Crear Ant."/>
+						<Button id="idBotonEditar" icon="sap-icon://edit-outside" press=".onVerificarAccion('editar')" type="Emphasized" text="Editar"/>
+						<Button id="idBotonEliminar" icon="sap-icon://delete" press=".onVerificarAccion('eliminar')" type="Emphasized" text="Eliminar"/>
+						<Button id="idBotonNuevo" icon="sap-icon://create-form" press="onAgregarSolicitud" type="Emphasized" text="Nuevo"/>
+						<Button type="Emphasized" text="Reporte Excel"  id="idExcel" press="onPressExcel" icon="sap-icon://excel-attachment"/>
+						<!--<Button icon="sap-icon://check-availability" press="onVisualizarSolicitud" type="Emphasized" text="Visualizar"/>-->
+						
+					</OverflowToolbar>
+								</headerToolbar>
+						<items>
+							<ObjectListItem title="{myParam>MOT_SOL}" intro="Solicitante: {myParam>USR_SOL}" icon="sap-icon://sap-box" type="Active"
+								number="Nro. {myParam>NRO_SOL}">
+								<firstStatus>
+									<ObjectStatus title="Tipo de solicitud" text="{path: 'myParam>TIP_SOL', formatter: '.tipoSolicitudFormato2'}"
+										state="{path: 'myParam>TIP_SOL', formatter: '.tipoSolicitudFormato1'}"/>
+								</firstStatus>
+								<secondStatus>
+									<ObjectStatus title="Estado" text="{path: 'myParam>EST_SOL', formatter: '.tipoSolicitudEstado2'}"
+										state="{path: 'myParam>EST_SOL', formatter: '.tipoSolicitudEstado'}"/>
+								</secondStatus>
+								<attributes>
+									<ObjectAttribute text="{path: 'myParam>FEC_SOL', formatter: '.fecSolicitudFormato'}" title="Fec. Solicitud"/>
+									<ObjectAttribute text="{path: 'myParam>WERKS', formatter: '.areaFormato'}" title="Área"/>
+								</attributes>
+							</ObjectListItem>
+						</items>
+					</List>
+				</content>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>

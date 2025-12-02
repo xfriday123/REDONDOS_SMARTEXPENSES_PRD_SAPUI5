@@ -1,0 +1,98 @@
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:m="sap.m" xmlns:layout="sap.ui.layout"
+	controllerName="nsrdos.uientregasrend.controller.Vista_Menu_Principal" xmlns:html="http://www.w3.org/1999/xhtml">
+	<m:App id="app">
+		<m:pages>
+			<m:Page title="Title">
+				<m:customHeader>
+					<m:OverflowToolbar height="auto" width="100%">
+						<ToolbarSpacer></ToolbarSpacer>
+						<ToolbarSpacer></ToolbarSpacer>
+						<m:Title text="Sistema de rendición de gastos" titleStyle="H5"/>
+						<ToolbarSpacer></ToolbarSpacer>
+						<m:Title id="idTilulo" text="" titleStyle="H6"/>
+						<ComboBox id="idUserRendidor" editable="true" items="{ path: 'myParam>/listTablaUseruniP'}" selectionChange="onSelectUseruniP" placeholder="- Seleccione Usuario-" required="true" width="200px">
+                            <core:Item key="{myParam>USR_SAP}" text="{myParam>USR_SAP}"/>
+                        </ComboBox>
+						<core:Icon src="sap-icon://customer" class="size2" color="#d10a0a"></core:Icon>
+						<m:Button icon="sap-icon://log" press="LogOffPress" type="Emphasized"/>
+						<!--<m:Button icon="sap-icon://print" press="pressPrintPrueba" type="Emphasized"/>-->
+					</m:OverflowToolbar>
+				</m:customHeader>
+				<m:content>
+					<layout:Grid id="ObjectPageLayout" defaultSpan="L12 M12 S12">
+						<layout:content>
+							<m:VBox>
+								<layout:HorizontalLayout></layout:HorizontalLayout>
+								<layout:HorizontalLayout></layout:HorizontalLayout>
+								<!--<m:HBox justifyContent="Center">
+									<m:Title text="Bienvenido" titleStyle="H2"/>
+								</m:HBox>-->
+								<m:HBox justifyContent="Center">
+									<m:SlideTile class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout">
+										<m:tiles>
+											<m:GenericTile backgroundImage="./img/entrega_rendir_1.jpg" frameType="TwoByOne" press="press">
+												<m:TileContent id="idFecha1" footer="">
+													<m:NewsContent contentText="El sistema de entregas a rendir cuenta con las bandejas de solicitud, anticipo y liquidación."
+														subheader="Usuario: {userapi>/name}"/>
+												</m:TileContent>
+											</m:GenericTile>
+											<m:GenericTile backgroundImage="./img/entrega_rendir_2.jpg" frameType="TwoByOne" press="press">
+												<m:TileContent id="idFecha2" footer="">
+													<m:NewsContent contentText="Aquellos que estén autorizados, accederán a la sección de liberación de anticipos." subheader=""/>
+												</m:TileContent>
+											</m:GenericTile>
+										</m:tiles>
+									</m:SlideTile>
+								</m:HBox>
+							</m:VBox>
+							<m:VBox>
+								<layout:HorizontalLayout></layout:HorizontalLayout>
+								<layout:HorizontalLayout></layout:HorizontalLayout>
+								<m:HBox justifyContent="Center">
+									<m:ScrollContainer height='50%' horizontal='true' vertical='false'>
+										<m:GenericTile visible="false" id="idTil01" class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout" header="Bandeja de solicitudes" press="pressBandejaSolicitud">
+											<m:TileContent>
+												<m:ImageContent src="sap-icon://sap-box"/>
+											</m:TileContent>
+										</m:GenericTile>
+										<m:GenericTile visible="false" id="idTil02" class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout" header="Bandeja de anticipos" press="pressBandejaAnticipo">
+											<m:TileContent>
+												<m:ImageContent src="sap-icon://travel-expense"/>
+											</m:TileContent>
+										</m:GenericTile>
+										<m:GenericTile id="idTil03"  visible="false" class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout" header="Liberador de anticipos" press="pressLiberadorAnticipo">
+											<m:TileContent>
+														<m:NumericContent id="idNumericContent01" value="0" icon="sap-icon://travel-expense-report" withMargin="false" />
+											</m:TileContent>
+										</m:GenericTile>
+										<m:GenericTile id="idTil04" visible="false" class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout" header="Bandeja de liquidación" press="pressBandejaLiquidacion">
+											<m:TileContent>
+												<m:ImageContent src="sap-icon://batch-payments"/>
+											</m:TileContent>
+										</m:GenericTile>
+											<m:GenericTile id="idTil05" visible="false" class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout" header="Liberador de liquidación" press="pressLiberadorLiquidacion">
+											<m:TileContent>
+													<m:NumericContent id="idNumericContent02" value="0" icon="sap-icon://travel-expense-report" withMargin="false" />
+											</m:TileContent>
+										</m:GenericTile>
+											<m:GenericTile id="idTil06" visible="false" class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout" header="Administrador de datos" press="pressAdministrador">
+											<m:TileContent>
+												<m:ImageContent src="sap-icon://key-user-settings"/>
+											</m:TileContent>
+										</m:GenericTile>
+										
+											<m:GenericTile id="idTil07" visible="false" class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout" header="Historial de aprobados" press="pressHistorial">
+											<m:TileContent>
+												<m:ImageContent src="sap-icon://task"/>
+											</m:TileContent>
+										</m:GenericTile>
+									</m:ScrollContainer>
+								</m:HBox>
+							</m:VBox>
+						</layout:content>
+					</layout:Grid>
+				</m:content>
+			</m:Page>
+		</m:pages>
+	</m:App>
+</mvc:View>
